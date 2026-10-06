@@ -1,0 +1,188 @@
+{
+  "dataset": "CICIDS2017",
+  "synthetic": false,
+  "official_description": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "acquisition_source": "https://huggingface.co/datasets/c01dsnap/CIC-IDS2017",
+  "normalized_source": "C:\\Users\\Asus\\OneDrive\\Documents\\ChatGPT\\dissertation\\backend\\data\\CICIDS2017.csv",
+  "normalized_sha256": "0b79c38916b1d7008b0b93e948c9d4f3a9fa116f0b130ef346cd026948ee10f6",
+  "prior_preparation": {
+    "schema_version": 1,
+    "dataset": "CICIDS2017",
+    "created_at": "2026-09-01T13:53:27.583519+00:00",
+    "output": "CICIDS2017.csv",
+    "output_sha256": "0b79c38916b1d7008b0b93e948c9d4f3a9fa116f0b130ef346cd026948ee10f6",
+    "input_rows": 589616,
+    "output_rows": 441089,
+    "dropped_rows": 148527,
+    "features": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "fwd_pkt_len_mean",
+      "bwd_pkt_len_mean",
+      "flow_bytes_s",
+      "flow_pkts_s",
+      "fwd_iat_mean",
+      "bwd_iat_mean",
+      "pkt_len_var",
+      "syn_flag_cnt",
+      "down_up_ratio"
+    ],
+    "malformed_csv_rows": "skipped by parser",
+    "sampling": {
+      "max_rows_per_label_per_source": 50000,
+      "method": "deterministic randomized selection within sequential 250000-row chunks"
+    },
+    "labels": {
+      "Benign": 320849,
+      "DDoS": 49948,
+      "DoS Hulk": 38315,
+      "DoS GoldenEye": 10281,
+      "DoS Slowhttptest": 5178,
+      "DoS slowloris": 4876,
+      "FTP-Patator": 4264,
+      "SSH-Patator": 3151,
+      "Web Attack - Brute Force": 1426,
+      "Bot": 1337,
+      "PortScan": 746,
+      "Web Attack - XSS": 651,
+      "Infiltration": 36,
+      "Web Attack - Sql Injection": 20,
+      "Heartbleed": 11
+    },
+    "sources": [
+      {
+        "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+        "size": 77123859,
+        "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+      },
+      {
+        "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+        "size": 76906168,
+        "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b"
+      },
+      {
+        "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+        "size": 58316725,
+        "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000"
+      },
+      {
+        "file": "Monday-WorkingHours.pcap_ISCX.csv",
+        "size": 176927918,
+        "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34"
+      },
+      {
+        "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+        "size": 83102436,
+        "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5"
+      },
+      {
+        "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+        "size": 52023263,
+        "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d"
+      },
+      {
+        "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+        "size": 135078995,
+        "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851"
+      },
+      {
+        "file": "Wednesday-workingHours.pcap_ISCX.csv",
+        "size": 225166395,
+        "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a"
+      }
+    ]
+  },
+  "verified_raw_source_files": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "features": [
+    "flow_duration",
+    "tot_fwd_pkts",
+    "tot_bwd_pkts",
+    "fwd_pkt_len_mean",
+    "bwd_pkt_len_mean",
+    "flow_bytes_s",
+    "flow_pkts_s",
+    "fwd_iat_mean",
+    "bwd_iat_mean",
+    "pkt_len_var",
+    "syn_flag_cnt",
+    "down_up_ratio"
+  ],
+  "feature_selection": "Fixed 12-column projection inherited from source preparation; no label-based feature selection.",
+  "normalization_input_rows": 589616,
+  "normalized_input_rows": 441089,
+  "input_class_counts": {
+    "Benign": 320849,
+    "DDoS": 49948,
+    "DoS Hulk": 38315,
+    "DoS GoldenEye": 10281,
+    "DoS Slowhttptest": 5178,
+    "DoS slowloris": 4876,
+    "FTP-Patator": 4264,
+    "SSH-Patator": 3151,
+    "Web Attack - Brute Force": 1426,
+    "Bot": 1337,
+    "PortScan": 746,
+    "Web Attack - XSS": 651,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 20,
+    "Heartbleed": 11
+  },
+  "invalid_rows_removed": 0,
+  "ambiguous_feature_rows_removed": 1473,
+  "duplicate_feature_rows_removed": 0,
+  "classes_excluded_fewer_than_10_rows": {},
+  "cleaned_class_counts": {
+    "Benign": 320171,
+    "DDoS": 49942,
+    "DoS Hulk": 37998,
+    "DoS GoldenEye": 10260,
+    "DoS Slowhttptest": 5169,
+    "DoS slowloris": 4865,
+    "FTP-Patator": 4252,
+    "SSH-Patator": 3012,
+    "Web Attack - Brute Force": 1361,
+    "Bot": 1230,
+    "PortScan": 669,
+    "Web Attack - XSS": 628,
+    "Infiltration": 35,
+    "Web Attack - Sql Injection": 13,
+    "Heartbleed": 11
+  },
+  "sampling": {
+    "method": "seeded uniform sampling within each cleaned class",
+    "seed": 42,
+    "attack_class_cap": 3000,
+    "benign_class_cap": 10000,
+    "full_dataset_evaluation": false,
+    "note": "This changes class prevalence; prior normalized data were already capped per source/label."
+  },
+  "subset_rows": 34947,
+  "subset_class_counts": {
+    "Benign": 10000,
+    "DoS slowloris": 3000,
+    "DoS Slowhttptest": 3000,
+    "DoS GoldenEye": 3000,
+    "DoS Hulk": 3000,
+    "FTP-Patator": 3000,
+    "DDoS": 3000,
+    "SSH-Patator": 3000,
+    "Web Attack - Brute Force": 1361,
+    "Bot": 1230,
+    "PortScan": 669,
+    "Web Attack - XSS": 628,
+    "Infiltration": 35,
+    "Web Attack - Sql Injection": 13,
+    "Heartbleed": 11
+  },
+  "subset_sha256": "3f66f35f6e377d7a94f2f975266855390172b395d6fdd52a7d5ce092b428ade1"
+}

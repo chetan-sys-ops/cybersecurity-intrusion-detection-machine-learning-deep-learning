@@ -1,0 +1,201 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "synthetic": false,
+  "official_description": "https://www.unb.ca/cic/datasets/ids-2018.html",
+  "acquisition_source": "s3://cse-cic-ids2018/Processed Traffic Data for ML Algorithms/",
+  "normalized_source": "C:\\Users\\Asus\\OneDrive\\Documents\\ChatGPT\\dissertation\\backend\\data\\CSE-CIC-IDS2018.csv",
+  "normalized_sha256": "67a0b09654e5020e18a8d44407f7421d47e2e2d957d8e43d0bd771535aac535c",
+  "prior_preparation": {
+    "schema_version": 1,
+    "dataset": "CSE-CIC-IDS2018",
+    "created_at": "2026-09-01T13:51:31.527509+00:00",
+    "output": "CSE-CIC-IDS2018.csv",
+    "output_sha256": "67a0b09654e5020e18a8d44407f7421d47e2e2d957d8e43d0bd771535aac535c",
+    "input_rows": 1005217,
+    "output_rows": 665646,
+    "dropped_rows": 339571,
+    "features": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "fwd_pkt_len_max",
+      "bwd_pkt_len_max",
+      "flow_bytes_s",
+      "flow_iat_mean",
+      "active_mean",
+      "idle_mean",
+      "pkt_size_avg",
+      "fin_flag_cnt",
+      "psh_flag_cnt"
+    ],
+    "malformed_csv_rows": "skipped by parser",
+    "sampling": {
+      "max_rows_per_label_per_source": 50000,
+      "method": "deterministic randomized selection within sequential 250000-row chunks"
+    },
+    "labels": {
+      "Benign": 388235,
+      "Infilteration": 70326,
+      "DDoS attacks-LOIC-HTTP": 49238,
+      "DoS attacks-GoldenEye": 41354,
+      "DDOS attack-HOIC": 39040,
+      "SSH-Bruteforce": 29863,
+      "DoS attacks-Hulk": 28236,
+      "DoS attacks-Slowloris": 9569,
+      "Bot": 7109,
+      "DDOS attack-LOIC-UDP": 1730,
+      "Brute Force -Web": 540,
+      "Brute Force -XSS": 225,
+      "SQL Injection": 80,
+      "DoS attacks-SlowHTTPTest": 53,
+      "FTP-BruteForce": 48
+    },
+    "sources": [
+      {
+        "file": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 352368373,
+        "sha256": "2be6b63312b5fa112d4b12fa124e4870436aae7e8fe51fb793c37bf64d2d1130"
+      },
+      {
+        "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 333723605,
+        "sha256": "1a4919faa0c49c7af97230b0c2d076eba23ee6dd81103a3801d51ac316355d8b"
+      },
+      {
+        "file": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 382840456,
+        "sha256": "d0a7f5059d9823b6e9b392b759e306481a3502d190dea7a1b5502ae079ea069b"
+      },
+      {
+        "file": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 4054925350,
+        "sha256": "7287a4d7740a1dddbf330ceb2beb6a4889d33ba63674558a68b5eb50d16711df"
+      },
+      {
+        "file": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 107842858,
+        "sha256": "b0534c5d7d8b41e03df71c6966c995d116a8ed28e61f377c8b14cdf5d28f4edf"
+      },
+      {
+        "file": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 375945899,
+        "sha256": "fa2947a8256d81ee9103ae16139d62d0e17aa23e696ee80d9e76fb51c01c9c4b"
+      },
+      {
+        "file": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 382636202,
+        "sha256": "da33c927018274f9d49b145baa00e4ce0526c25b3b890b34c489e247b5e24544"
+      },
+      {
+        "file": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 358223333,
+        "sha256": "acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147"
+      },
+      {
+        "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 328893673,
+        "sha256": "a5f4a1c2689e0aa6566c03a58466de9c407c0be0cbd3cc69306544026611be04"
+      },
+      {
+        "file": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+        "size": 209249758,
+        "sha256": "f15e2a12304446058a0186c8ad67de2bd15735a9ba5c70c9a1f4c4242ab06771"
+      }
+    ]
+  },
+  "verified_raw_source_files": [
+    "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv"
+  ],
+  "features": [
+    "flow_duration",
+    "tot_fwd_pkts",
+    "tot_bwd_pkts",
+    "fwd_pkt_len_max",
+    "bwd_pkt_len_max",
+    "flow_bytes_s",
+    "flow_iat_mean",
+    "active_mean",
+    "idle_mean",
+    "pkt_size_avg",
+    "fin_flag_cnt",
+    "psh_flag_cnt"
+  ],
+  "feature_selection": "Fixed 12-column projection inherited from source preparation; no label-based feature selection.",
+  "normalization_input_rows": 1005217,
+  "normalized_input_rows": 665646,
+  "input_class_counts": {
+    "Benign": 388235,
+    "Infilteration": 70326,
+    "DDoS attacks-LOIC-HTTP": 49238,
+    "DoS attacks-GoldenEye": 41354,
+    "DDOS attack-HOIC": 39040,
+    "SSH-Bruteforce": 29863,
+    "DoS attacks-Hulk": 28236,
+    "DoS attacks-Slowloris": 9569,
+    "Bot": 7109,
+    "DDOS attack-LOIC-UDP": 1730,
+    "Brute Force -Web": 540,
+    "Brute Force -XSS": 225,
+    "SQL Injection": 80,
+    "DoS attacks-SlowHTTPTest": 53,
+    "FTP-BruteForce": 48
+  },
+  "invalid_rows_removed": 0,
+  "ambiguous_feature_rows_removed": 31747,
+  "duplicate_feature_rows_removed": 12,
+  "classes_excluded_fewer_than_10_rows": {
+    "DoS attacks-SlowHTTPTest": 6,
+    "FTP-BruteForce": 1
+  },
+  "cleaned_class_counts": {
+    "Benign": 379339,
+    "Infilteration": 62842,
+    "DDoS attacks-LOIC-HTTP": 49231,
+    "DoS attacks-GoldenEye": 41352,
+    "DDOS attack-HOIC": 32384,
+    "SSH-Bruteforce": 29819,
+    "DoS attacks-Hulk": 20460,
+    "DoS attacks-Slowloris": 9521,
+    "Bot": 6581,
+    "DDOS attack-LOIC-UDP": 1730,
+    "Brute Force -Web": 399,
+    "Brute Force -XSS": 166,
+    "SQL Injection": 56,
+    "DoS attacks-SlowHTTPTest": 6,
+    "FTP-BruteForce": 1
+  },
+  "sampling": {
+    "method": "seeded uniform sampling within each cleaned class",
+    "seed": 42,
+    "attack_class_cap": 3000,
+    "benign_class_cap": 10000,
+    "full_dataset_evaluation": false,
+    "note": "This changes class prevalence; prior normalized data were already capped per source/label."
+  },
+  "subset_rows": 36351,
+  "subset_class_counts": {
+    "Benign": 10000,
+    "DoS attacks-Hulk": 3000,
+    "DDoS attacks-LOIC-HTTP": 3000,
+    "DDOS attack-HOIC": 3000,
+    "DoS attacks-GoldenEye": 3000,
+    "DoS attacks-Slowloris": 3000,
+    "SSH-Bruteforce": 3000,
+    "Infilteration": 3000,
+    "Bot": 3000,
+    "DDOS attack-LOIC-UDP": 1730,
+    "Brute Force -Web": 399,
+    "Brute Force -XSS": 166,
+    "SQL Injection": 56
+  },
+  "subset_sha256": "3cd67ce07a9cca1a1f8851e876aaba1343c4970228abc5f376279431f629c5cf"
+}

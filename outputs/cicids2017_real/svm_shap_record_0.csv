@@ -1,0 +1,13 @@
+feature,SHAP contribution
+numeric__fwd_iat_mean,0.1390753466648804
+numeric__bwd_pkt_len_mean,0.11677599685330198
+numeric__bwd_iat_mean,0.11660760112045543
+numeric__flow_bytes_s,0.09109584965708989
+numeric__flow_pkts_s,0.07430413531200952
+numeric__pkt_len_var,0.0631458106397132
+numeric__flow_duration,0.03076663373647165
+numeric__down_up_ratio,0.024737734640782105
+numeric__syn_flag_cnt,0.024596773654180504
+numeric__tot_bwd_pkts,0.017915088584661065
+numeric__tot_fwd_pkts,0.011521892147271229
+numeric__fwd_pkt_len_mean,0.007845410546801296

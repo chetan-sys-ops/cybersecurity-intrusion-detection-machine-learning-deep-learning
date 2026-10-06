@@ -1,0 +1,24 @@
+[server]
+address = "127.0.0.1"
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#007B8D"
+backgroundColor = "#040710"
+secondaryBackgroundColor = "#091021"
+textColor = "#F8FAFC"
+linkColor = "#00E5FF"
+borderColor = "#1A2542"
+headingFont = "monospace"
+font = "sans-serif"
+chartCategoricalColors = ["#00E5FF", "#FF2A55", "#FF8A00", "#00E676", "#A78BFA"]
+
+[theme.sidebar]
+backgroundColor = "#091021"
+secondaryBackgroundColor = "#111B30"

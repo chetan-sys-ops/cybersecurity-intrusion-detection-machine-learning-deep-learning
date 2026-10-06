@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "CICIDS2017",
+    "persisted_model_detector_pairs_checked": 12,
+    "test_rows": 7974,
+    "supervised_shap_records_checked": 18,
+    "novelty_shap_checks": 2,
+    "split_and_metadata_checks": "passed",
+    "status": "passed"
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "persisted_model_detector_pairs_checked": 12,
+    "test_rows": 9671,
+    "supervised_shap_records_checked": 18,
+    "novelty_shap_checks": 2,
+    "split_and_metadata_checks": "passed",
+    "status": "passed"
+  }
+]

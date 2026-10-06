@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 2.436793241698849,
+    "validation_loss": 2.194375514984131
+  },
+  {
+    "epoch": 2,
+    "training_loss": 1.981535107513141,
+    "validation_loss": 1.7530444860458374
+  },
+  {
+    "epoch": 3,
+    "training_loss": 1.6579915448927491,
+    "validation_loss": 1.4472393989562988
+  },
+  {
+    "epoch": 4,
+    "training_loss": 1.4506305039429865,
+    "validation_loss": 1.2773064374923706
+  },
+  {
+    "epoch": 5,
+    "training_loss": 1.3238401165588387,
+    "validation_loss": 1.1634668111801147
+  },
+  {
+    "epoch": 6,
+    "training_loss": 1.1751431246529813,
+    "validation_loss": 1.0288262367248535
+  },
+  {
+    "epoch": 7,
+    "training_loss": 1.0594281174496618,
+    "validation_loss": 0.9909809827804565
+  },
+  {
+    "epoch": 8,
+    "training_loss": 0.9823286739482304,
+    "validation_loss": 0.864492654800415
+  },
+  {
+    "epoch": 9,
+    "training_loss": 0.8903791399062181,
+    "validation_loss": 0.8457043170928955
+  },
+  {
+    "epoch": 10,
+    "training_loss": 0.8654353733558909,
+    "validation_loss": 0.7974205613136292
+  },
+  {
+    "epoch": 11,
+    "training_loss": 0.7850666627722451,
+    "validation_loss": 0.7160572409629822
+  },
+  {
+    "epoch": 12,
+    "training_loss": 0.732252698140868,
+    "validation_loss": 0.6861824989318848
+  },
+  {
+    "epoch": 13,
+    "training_loss": 0.667754046839178,
+    "validation_loss": 0.5992506146430969
+  },
+  {
+    "epoch": 14,
+    "training_loss": 0.653057218931921,
+    "validation_loss": 0.6240049600601196
+  },
+  {
+    "epoch": 15,
+    "training_loss": 0.6390196775806699,
+    "validation_loss": 0.5712935328483582
+  },
+  {
+    "epoch": 16,
+    "training_loss": 0.5954700333083318,
+    "validation_loss": 0.5298696756362915
+  },
+  {
+    "epoch": 17,
+    "training_loss": 0.5770938558620918,
+    "validation_loss": 0.5765945911407471
+  },
+  {
+    "epoch": 18,
+    "training_loss": 0.5526047386512625,
+    "validation_loss": 0.4948355257511139
+  },
+  {
+    "epoch": 19,
+    "training_loss": 0.5456302078714244,
+    "validation_loss": 0.5129555463790894
+  },
+  {
+    "epoch": 20,
+    "training_loss": 0.5087336718299516,
+    "validation_loss": 0.4812709093093872
+  }
+]
